@@ -1,5 +1,5 @@
 # 3c.CREATION FOR FILE TRANSFER USING TCP SOCKETS
-
+```
 ```
 ## AIM
 To write a python program for creating File Transfer using TCP Sockets Links
@@ -11,7 +11,7 @@ To write a python program for creating File Transfer using TCP Sockets Links
 5. In the client side receive the file from server and then write the content into it.
 ## PROGRAM
 
-CLIENT
+CLIENT:
 ```
 import socket 
 s = socket.socket() 
@@ -32,7 +32,7 @@ with open('received_file', 'wb') as f:
       s.close() 
       print('connection closed')
 ```
-SERVER
+SERVER:
 ```
 import socket 
 port = 60000 
